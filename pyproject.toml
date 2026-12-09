@@ -2,7 +2,7 @@
 name = "kr-recall-mcp"
 version = "0.1.0"
 description = "MCP server that verifies Korean food recalls, overseas direct-purchase import bans, and cosmetics/household-chemical recalls."
-readme = "README.md"
+readme = { text = "Korean product recall MCP server (kr-recall-mcp): verifies MFDS food recalls, overseas direct-purchase import bans, and cosmetics/household-chemical recalls. Full documentation: https://github.com/wnsrb003/kr-recall-mcp", content-type = "text/markdown" }
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "nunu" }]
