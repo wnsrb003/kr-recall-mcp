@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "kr-recall": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/absolute/path/to/kr-recall-mcp",
+        "python",
+        "-m",
+        "kr_recall_mcp.server"
+      ],
+      "env": {
+        "KRMCP_TRANSPORT": "stdio",
+        "KR_RECALL_DATA_MODE": "auto",
+        "FOODSAFETY_API_KEY": "your_foodsafetykorea_key",
+        "DATA_GO_KR_API_KEY": "your_datagokr_key",
+        "CONSUMER24_API_KEY": "your_consumer24_service_key"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ns2:selectCntntsForOpenAPIResponse xmlns:ns2="http://www.consumer.go.kr/openapi">
+  <channel>
+    <return>
+      <allCnt>2</allCnt>
+      <code>00</code>
+      <codeMsg>NORMAL</codeMsg>
+    </return>
+    <content>
+      <recallSn>RCL_0000000000556061</recallSn>
+      <cntntsId>0206</cntntsId>
+      <productNm><![CDATA[더마랩 글로우 리페어 앰플 30mL]]></productNm>
+      <makr><![CDATA[더마랩]]></makr>
+      <bsnmNm><![CDATA[더마랩]]></bsnmNm>
+      <mnfcturPd><![CDATA[2026.09.12]]></mnfcturPd>
+      <modlNmInfo><![CDATA[글로우 리페어 앰플 30mL(30ml)]]></modlNmInfo>
+      <mnfcturNoInfo><![CDATA[GA-26-0912]]></mnfcturNoInfo>
+      <stdBrcd><![CDATA[8801234567890]]></stdBrcd>
+      <distbTmlmtDe><![CDATA[2028.09.11]]></distbTmlmtDe>
+      <prmisnNo><![CDATA[제2026-화장품-0912호]]></prmisnNo>
+      <aditfield13><![CDATA[정제수, 글리세린, 메틸이소티아졸리논]]></aditfield13>
+      <etclnfo><![CDATA[]]></etclnfo>
+      <recallSe><![CDATA[영업자 회수]]></recallSe>
+      <recallPublctBgnde><![CDATA[20261030]]></recallPublctBgnde>
+      <recallPublctEndde><![CDATA[20271030]]></recallPublctEndde>
+      <injryCauseResult><![CDATA[사용금지 원료(메틸이소티아졸리논) 함유]]></injryCauseResult>
+      <injryFrgltyTrgter><![CDATA[피부 자극 우려]]></injryFrgltyTrgter>
+      <hrmflGrad><![CDATA[2등급]]></hrmflGrad>
+      <acdntCn><![CDATA[피부염 호소 사례 접수]]></acdntCn>
+      <cnsmrGhvrTips><![CDATA[해당 제품을 구입한 소비자는 판매처에 반품하거나 고객센터로 문의하세요.]]></cnsmrGhvrTips>
+      <trtmtAtpn><![CDATA[사용 중지]]></trtmtAtpn>
+      <recallBgnde><![CDATA[20261030]]></recallBgnde>
+      <recallEndde><![CDATA[20271030]]></recallEndde>
+      <recallProcssInfo><![CDATA[판매중지 및 회수 후 폐기]]></recallProcssInfo>
+      <recallEntrpsInfo><![CDATA[더마랩 고객센터 1522-4400]]></recallEntrpsInfo>
+      <infoOriginInstt><![CDATA[식품의약품안전처]]></infoOriginInstt>
+      <infoOriginUrl><![CDATA[https://www.mfds.go.kr]]></infoOriginUrl>
+      <infoCreatInstt><![CDATA[식품의약품안전처]]></infoCreatInstt>
+      <infoCreatUrl><![CDATA[https://www.mfds.go.kr]]></infoCreatUrl>
+      <recallImgUrls><![CDATA[https://www.consumer.go.kr/openapi/recall/contents/recallApiImage.do?atchFileId=7845501]]></recallImgUrls>
+    </content>
+    <content>
+      <recallSn>RCL_0000000000544433</recallSn>
+      <cntntsId>0401</cntntsId>
+      <productNm><![CDATA[퓨어웍스 다목적 세정제 500mL]]></productNm>
+      <makr><![CDATA[퓨어웍스]]></makr>
+      <bsnmNm><![CDATA[퓨어웍스 주식회사]]></bsnmNm>
+      <mnfcturPd><![CDATA[2026.05.20]]></mnfcturPd>
+      <modlNmInfo><![CDATA[다목적 세정제 500mL]]></modlNmInfo>
+      <mnfcturNoInfo><![CDATA[전 로트]]></mnfcturNoInfo>
+      <stdBrcd><![CDATA[8809999112233]]></stdBrcd>
+      <distbTmlmtDe><![CDATA[]]></distbTmlmtDe>
+      <prmisnNo><![CDATA[유해화학물질-2026-0410]]></prmisnNo>
+      <aditfield13><![CDATA[]]></aditfield13>
+      <etclnfo><![CDATA[]]></etclnfo>
+      <recallSe><![CDATA[강제 회수]]></recallSe>
+      <recallPublctBgnde><![CDATA[20261005]]></recallPublctBgnde>
+      <recallPublctEndde><![CDATA[20271005]]></recallPublctEndde>
+      <injryCauseResult><![CDATA[기준 초과 유해물질(포름알데히드) 검출]]></injryCauseResult>
+      <injryFrgltyTrgter><![CDATA[호흡기·피부 자극]]></injryFrgltyTrgter>
+      <hrmflGrad><![CDATA[1등급]]></hrmflGrad>
+      <acdntCn><![CDATA[]]></acdntCn>
+      <cnsmrGhvrTips><![CDATA[사용을 중단하고 구입처에 반품하세요.]]></cnsmrGhvrTips>
+      <trtmtAtpn><![CDATA[환기 후 사용 중지]]></trtmtAtpn>
+      <recallBgnde><![CDATA[20261005]]></recallBgnde>
+      <recallEndde><![CDATA[20271005]]></recallEndde>
+      <recallProcssInfo><![CDATA[회수 후 폐기]]></recallProcssInfo>
+      <recallEntrpsInfo><![CDATA[퓨어웍스 1600-0000]]></recallEntrpsInfo>
+      <infoOriginInstt><![CDATA[환경부]]></infoOriginInstt>
+      <infoOriginUrl><![CDATA[https://www.me.go.kr]]></infoOriginUrl>
+      <infoCreatInstt><![CDATA[한국환경산업기술원]]></infoCreatInstt>
+      <infoCreatUrl><![CDATA[https://www.keiti.re.kr]]></infoCreatUrl>
+      <recallImgUrls><![CDATA[]]></recallImgUrls>
+    </content>
+  </channel>
+</ns2:selectCntntsForOpenAPIResponse>

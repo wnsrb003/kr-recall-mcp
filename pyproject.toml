@@ -1,0 +1,47 @@
+[project]
+name = "kr-recall-mcp"
+version = "0.1.0"
+description = "MCP server that verifies Korean food recalls, overseas direct-purchase import bans, and cosmetics/household-chemical recalls."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "nunu" }]
+keywords = ["mcp", "korea", "recall", "food-safety", "mfds", "cosmetics", "x402"]
+dependencies = [
+    "fastmcp>=4.1,<5",
+    "httpx>=0.27",
+    "rich>=14.0",
+]
+
+[project.urls]
+Repository = "https://github.com/wnsrb003/kr-recall-mcp"
+Documentation = "https://mcpize.com/developers/publish-mcp-server"
+
+[project.scripts]
+kr-recall-mcp = "kr_recall_mcp.server:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.24", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kr_recall_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]

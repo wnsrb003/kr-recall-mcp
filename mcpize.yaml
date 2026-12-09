@@ -1,0 +1,56 @@
+# mcpize.yaml — MCPize deployment configuration
+# Docs: https://mcpize.com/developers/publish-mcp-server
+version: 1
+name: kr-recall-mcp
+description: |
+  Verify Korean product safety before an agent recommends a purchase:
+  식품 회수·판매중지 (MFDS I0490), 해외직구 위해식품 통관 차단 (I2715),
+  화장품·생활화학제품 리콜 (data.go.kr 15106958 + 소비자24).
+  Returns a verdict, matched registry records and the exact coverage scanned.
+
+runtime: python
+entry: src/kr_recall_mcp/server.py
+
+build:
+  install: uv sync --frozen --no-dev
+
+startCommand:
+  type: http
+  command: .venv/bin/python -m kr_recall_mcp.server
+
+# Publisher secrets. All three are optional: without keys the server still runs,
+# answering food queries from the public sample feed (newest 5 rows) and marking
+# the cosmetics sources "unavailable" in every response.
+secrets:
+  - name: FOODSAFETY_API_KEY
+    required: false
+    description: >-
+      식품안전나라 OpenAPI 인증키 (openapi.foodsafetykorea.go.kr). Free after signup +
+      활용신청 for I0490 / I2715. Upgrades food answers from the 5-row sample feed to live data.
+  - name: DATA_GO_KR_API_KEY
+    required: false
+    description: >-
+      공공데이터포털 인증키 for 화장품 회수·판매중지 (15106958). Free, auto-approved.
+  - name: CONSUMER24_API_KEY
+    required: false
+    description: >-
+      소비자24 리콜정보 OpenAPI serviceKey (화장품 0206 / 생활화학제품 0401 / 위생용품 0208).
+      Requires 공정위 소비자24 활용신청 (본인확인).
+
+# x402 pay-per-call pricing is configured in the MCPize dashboard (Payments tab).
+# The dashboard is the source of truth; this block mirrors it once a wallet exists.
+#
+# pricing:
+#   protocol: x402
+#   network: base           # base-sepolia for a free testnet rehearsal
+#   recipient: "0x…"        # Base wallet you control (EIP-55 checksummed)
+#   asset: usdc
+#   tools:
+#     - name: check_food_recall
+#       price: "0.01"
+#     - name: check_overseas_food_ban
+#       price: "0.01"
+#     - name: check_cosmetic_recall
+#       price: "0.01"
+#     - name: verify_product_safety
+#       price: "0.02"

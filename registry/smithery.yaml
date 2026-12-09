@@ -1,0 +1,48 @@
+# Smithery project config for the hosted (remote) server.
+# Only `name`, `target`, `runtime`/`remote` and `startCommand` are interpreted;
+# display name, icon and tags are edited in the Smithery web panel.
+version: 1
+
+name: kr-recall-mcp
+displayName: Korean Recall & Import-Ban Checker
+description: >-
+  Verify Korean food recalls (MFDS I0490), overseas direct-purchase import bans (I2715) and
+  cosmetics / household-chemical recalls (data.go.kr 15106958 + 소비자24). One call returns a
+  verdict, the matched registry rows and the exact coverage scanned.
+homepage: https://github.com/wnsrb003/kr-recall-mcp
+icon: https://raw.githubusercontent.com/wnsrb003/kr-recall-mcp/main/assets/icon.png
+
+# Hosted remote MCP server (MCPize deployment) — nothing to install locally.
+runtime: remote
+
+remote:
+  transport: streamable-http
+  url: https://kr-recall-mcp.mcpize.run/mcp
+  # x402 payments are handled by the MCPize gateway; tools are callable without an account.
+
+auth:
+  type: none
+
+categories:
+  - data-analytics
+  - shopping
+  - research
+
+keywords:
+  - korea
+  - recall
+  - food-safety
+  - mfds
+  - cosmetics
+  - supplement
+  - import-ban
+  - commerce
+
+features:
+  tools: true
+  resources: false
+  prompts: false
+
+maintainer:
+  name: nunu
+  url: https://github.com/wnsrb003

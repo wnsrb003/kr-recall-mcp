@@ -1,0 +1,76 @@
+{
+  "I2715": {
+    "total_count": "5340",
+    "row": [
+      {
+        "LAST_UPDT_DTM": "20261207",
+        "CRET_DTM": "20261207",
+        "SELF_IMPORT_SEQ": "20260242",
+        "PRDT_NM": "Taoters DHT blocker",
+        "INGR_NM_LST": "Pygeum Africanum",
+        "MUFC_CNTRY_NM": "미국",
+        "STT_YMD": "20261207",
+        "BARCD_CTN": "",
+        "END_YMD": "20291231",
+        "MUFC_NM": "Taoters",
+        "IMAGE_URL": "https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260242&atch_file_seq=2730566&prgr_idntfc_grp=SELFIMPORTCUS, https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260242&atch_file_seq=2730567&prgr_idntfc_grp=SELFIMPORTCUS"
+      },
+      {
+        "LAST_UPDT_DTM": "20261209",
+        "CRET_DTM": "20261204",
+        "SELF_IMPORT_SEQ": "20260222",
+        "PRDT_NM": "HERBAL CLEAN ULTRA ELIMINEX STRAW-MANGO FLAVOR",
+        "INGR_NM_LST": "Echinacea, Ligustrum Berry",
+        "MUFC_CNTRY_NM": "미국",
+        "STT_YMD": "20261204",
+        "BARCD_CTN": "850027898100",
+        "END_YMD": "20291231",
+        "MUFC_NM": "Herbal Brands, Inc.(유통사)",
+        "IMAGE_URL": "https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260222&atch_file_seq=2730054&prgr_idntfc_grp=SELFIMPORTCUS, https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260222&atch_file_seq=2730055&prgr_idntfc_grp=SELFIMPORTCUS"
+      },
+      {
+        "LAST_UPDT_DTM": "20261209",
+        "CRET_DTM": "20261204",
+        "SELF_IMPORT_SEQ": "20260221",
+        "PRDT_NM": "GLOWING GODDESS",
+        "INGR_NM_LST": "Gelatin(Bovine)",
+        "MUFC_CNTRY_NM": "미국",
+        "STT_YMD": "20261204",
+        "BARCD_CTN": "990312318842",
+        "END_YMD": "20291231",
+        "MUFC_NM": "Glowing Goddess",
+        "IMAGE_URL": "https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260221&atch_file_seq=2730043&prgr_idntfc_grp=SELFIMPORTCUS, https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260221&atch_file_seq=2730044&prgr_idntfc_grp=SELFIMPORTCUS"
+      },
+      {
+        "LAST_UPDT_DTM": "20261209",
+        "CRET_DTM": "20261204",
+        "SELF_IMPORT_SEQ": "20260220",
+        "PRDT_NM": "AMULET Mindful Eating Supplement",
+        "INGR_NM_LST": "Gymnema Sylvestre",
+        "MUFC_CNTRY_NM": "영국",
+        "STT_YMD": "20261204",
+        "BARCD_CTN": "0604565992949",
+        "END_YMD": "20291231",
+        "MUFC_NM": "Amulet Health Limited(유통사)",
+        "IMAGE_URL": "https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260220&atch_file_seq=2730041&prgr_idntfc_grp=SELFIMPORTCUS, https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260220&atch_file_seq=2730042&prgr_idntfc_grp=SELFIMPORTCUS"
+      },
+      {
+        "LAST_UPDT_DTM": "20261209",
+        "CRET_DTM": "20261204",
+        "SELF_IMPORT_SEQ": "20260219",
+        "PRDT_NM": "vihado FORTE MELATONIN TROPFEN",
+        "INGR_NM_LST": "Melatonin",
+        "MUFC_CNTRY_NM": "독일",
+        "STT_YMD": "20261204",
+        "BARCD_CTN": "0700153898799",
+        "END_YMD": "20291231",
+        "MUFC_NM": "Vihado GmbH & Co. KG(유통사)",
+        "IMAGE_URL": "https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260219&atch_file_seq=2730037&prgr_idntfc_grp=SELFIMPORTCUS, https://coop.foodsafetykorea.go.kr/open/commonfileView.do?self_import_seq=20260219&atch_file_seq=2730038&prgr_idntfc_grp=SELFIMPORTCUS"
+      }
+    ],
+    "RESULT": {
+      "MSG": "정상처리되었습니다.",
+      "CODE": "INFO-000"
+    }
+  }
+}

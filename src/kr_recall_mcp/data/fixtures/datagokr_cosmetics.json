@@ -1,0 +1,59 @@
+{
+  "response": {
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    },
+    "body": {
+      "numOfRows": 3,
+      "pageNo": 1,
+      "totalCount": 3,
+      "items": {
+        "item": [
+          {
+            "ADDR": "서울특별시 강남구 테헤란로 100",
+            "ITEM_NAME": "베비언스 온리7 에센셜55 물티슈",
+            "DISPS_CONT": "특정 제조번호에서 세균수 기준 초과가 확인되어 전 로트 회수·폐기",
+            "MAKE_NO": "578C26CW05 외 7건",
+            "ENTP_NAME": "(주)엘지생활건강",
+            "MAKE_DATE": "2026-09-01",
+            "VALID_DATE": "2028-08-31",
+            "TARGET_PACK_UNIT": "70매",
+            "APPROVAL_DATE": "2026-11-20",
+            "ETC": "본사 반품 접수",
+            "RECALL_COMMAND_DATE": "2026-11-21",
+            "OPEN_END_DATE": "2027-11-21"
+          },
+          {
+            "ADDR": "경기도 화성시 향남읍 제약공단2길 30",
+            "ITEM_NAME": "데일리 선크림 SPF50+ PA++++",
+            "DISPS_CONT": "자외선차단 성분 표시량 미달(품질 부적합)",
+            "MAKE_NO": "SC26A01",
+            "ENTP_NAME": "코스맥스바이오 주식회사",
+            "MAKE_DATE": "2026-03-02",
+            "VALID_DATE": "2029-03-01",
+            "TARGET_PACK_UNIT": "50mL",
+            "APPROVAL_DATE": "2026-10-02",
+            "ETC": "",
+            "RECALL_COMMAND_DATE": "2026-10-05",
+            "OPEN_END_DATE": "2027-10-05"
+          },
+          {
+            "ADDR": "인천광역시 연수구 송도과학로 45",
+            "ITEM_NAME": "글로우 리페어 앰플 30mL",
+            "DISPS_CONT": "사용금지 원료(메틸이소티아졸리논) 함유",
+            "MAKE_NO": "GA-26-0912",
+            "ENTP_NAME": "더마랩",
+            "MAKE_DATE": "2026-09-12",
+            "VALID_DATE": "2028-09-11",
+            "TARGET_PACK_UNIT": "30mL",
+            "APPROVAL_DATE": "2026-10-28",
+            "ETC": "",
+            "RECALL_COMMAND_DATE": "2026-10-30",
+            "OPEN_END_DATE": "2027-10-30"
+          }
+        ]
+      }
+    }
+  }
+}

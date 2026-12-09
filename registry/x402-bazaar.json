@@ -1,0 +1,60 @@
+{
+  "$comment": "x402 Bazaar / 402-index style discovery metadata. Fill payTo with the Base wallet before publishing. USDC on Base: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 (6 decimals).",
+  "x402Version": 1,
+  "resources": [
+    {
+      "resource": "https://kr-recall-mcp.mcpize.run/mcp",
+      "type": "mcp",
+      "name": "kr-recall-mcp",
+      "title": "Korean Recall & Import-Ban Checker",
+      "description": "Check Korean food recalls (MFDS I0490), overseas direct-purchase import bans (I2715) and cosmetics/household-chemical recalls (data.go.kr 15106958 + 소비자24).",
+      "tags": ["korea", "recall", "food-safety", "mfds", "cosmetics", "import"],
+      "accepts": [
+        {
+          "scheme": "exact",
+          "network": "base",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x0000000000000000000000000000000000000000",
+          "maxAmountRequired": "10000",
+          "description": "check_food_recall / check_overseas_food_ban / check_cosmetic_recall — $0.01 per call"
+        },
+        {
+          "scheme": "exact",
+          "network": "base",
+          "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "payTo": "0x0000000000000000000000000000000000000000",
+          "maxAmountRequired": "20000",
+          "description": "verify_product_safety — $0.02 per call (all registries)"
+        }
+      ],
+      "tools": [
+        {
+          "name": "check_food_recall",
+          "price_usdc": "0.01",
+          "description": "국내 식품 회수·판매중지 조회 / Korean food recall lookup"
+        },
+        {
+          "name": "check_overseas_food_ban",
+          "price_usdc": "0.01",
+          "description": "해외직구 위해식품 차단 조회 / overseas direct-purchase import ban lookup"
+        },
+        {
+          "name": "check_cosmetic_recall",
+          "price_usdc": "0.01",
+          "description": "화장품·생활화학제품 리콜 조회 / cosmetics & household recall lookup"
+        },
+        {
+          "name": "verify_product_safety",
+          "price_usdc": "0.02",
+          "description": "통합 안전 검증 / one-stop verification across all registries"
+        }
+      ],
+      "outputSchema": {
+        "verdict": "recall_found | no_match | partial | unavailable",
+        "matches": "array of registry records",
+        "coverage": "records scanned per source"
+      },
+      "contact": "https://github.com/wnsrb003/kr-recall-mcp"
+    }
+  ]
+}
