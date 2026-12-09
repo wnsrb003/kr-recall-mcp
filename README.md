@@ -234,3 +234,20 @@ Streamable-HTTP health/root/server-card routes, and end-to-end MCP calls.
 ## License
 
 MIT. Registry data © 식품의약품안전처 / 공정거래위원회, 이용허락범위 제한 없음.
+
+---
+
+## 8. Hosted endpoint (MCPize)
+
+A hosted copy runs on MCPize, so you can try the tools without deploying anything:
+
+| | |
+|---|---|
+| Marketplace listing | https://mcpize.com/mcp/kr-recall-mcp |
+| MCP endpoint | https://kr-recall-mcp.mcpize.run |
+| Claude Code | `claude mcp add --transport http --scope user kr-recall-mcp https://kr-recall-mcp.mcpize.run` |
+
+The hosted copy runs in shared-credential mode: it uses the publisher's
+소비자24 key, so cosmetics/household-chemical recall lookups work for every
+caller, and food lookups use the public `sample` feed until a
+`FOODSAFETY_API_KEY` is added. Self-host with your own keys for full coverage.
