@@ -1,5 +1,33 @@
 # 🛡️ kr-recall-mcp — Korean recall & import-ban verification for AI agents
 
+[![Glama score](https://glama.ai/mcp/servers/wnsrb003/kr-recall-mcp/badges/score.svg)](https://glama.ai/mcp/servers/wnsrb003/kr-recall-mcp)
+[![MCPize](https://img.shields.io/badge/MCPize-hosted%20%C2%B7%20free%20tier-6e56cf)](https://mcpize.com/mcp/kr-recall-mcp)
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+**Run it in one click (no install):** <https://mcpize.com/mcp/kr-recall-mcp> — hosted on MCPize, free tier included.
+
+```bash
+claude mcp add --transport http --scope user kr-recall-mcp https://kr-recall-mcp.mcpize.run
+```
+
+Claude Desktop / Cursor (stdio, local):
+
+```json
+{
+  "mcpServers": {
+    "kr-recall": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/kr-recall-mcp", "python", "-m", "kr_recall_mcp.server"],
+      "env": {"KRMCP_TRANSPORT": "stdio"}
+    }
+  }
+}
+```
+
+- Browse the tools and the quality score on [Glama](https://glama.ai/mcp/servers/wnsrb003/kr-recall-mcp), or test the tools online with [MCP Inspector](https://glama.ai/mcp/inspector).
+- Full local setup, API keys and live-data instructions: [§2 Quickstart](#2-quickstart).
+
 An MCP server that answers one question an agent gets all day long:
 
 > "이 직구 영양제 / 과자 / 선크림, 한국에서 리콜이나 통관 차단 걸린 거 아니야?"
