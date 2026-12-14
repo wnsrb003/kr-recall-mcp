@@ -5,12 +5,9 @@
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776ab)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**Run it in one click (no install):** <https://mcpize.com/mcp/kr-recall-mcp> — hosted on MCPize, free tier included.
+**Run it hosted (no install):** <https://mcpize.com/mcp/kr-recall-mcp> — MCPize handles auth and billing; copy the connect snippet from the server page (the gateway `https://kr-recall-mcp.mcpize.run` answers `Bearer token required` until you use the token MCPize issues for your account).
 
-```bash
-claude mcp add --transport http --scope user kr-recall-mcp https://kr-recall-mcp.mcpize.run
-```
-
+For a token-free run, use the local stdio config below.
 Claude Desktop / Cursor (stdio, local):
 
 ```json
